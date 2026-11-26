@@ -1,0 +1,36 @@
+# Contributing
+
+## A theme of your own
+
+Start with the **theme kit**, [lordbasex/lordos-theme-kit](https://github.com/lordbasex/lordos-theme-kit): a Claude Code
+plugin that creates a theme, runs the same static checks LordOS runs, takes the theme tour's screenshots and fills in
+the issue form. The full guide is LordOS's [`docs/THEMES-GUIDE.md`](https://github.com/lordbasex/LordOS/blob/main/docs/THEMES-GUIDE.md).
+
+Share it with the **"New desktop style"** issue form in the LordOS repository
+([open the form](https://github.com/lordbasex/LordOS/issues/new?template=new-desktop-style.yml)). A community theme
+installs from its source `.zip` in Settings → Appearance → Install from a File…, where LordOS builds it itself and runs
+it with a restricted API. Only the official themes live in this repository.
+
+Rules for every theme:
+
+- **Its own name**, never "Lord …" (and no other product's or company's name).
+- **A real author** in `theme.json`: `author`, and `email` and `organization` when there is one; a `license` as an
+  SPDX expression.
+- Visible text through `t()` with every language LordOS ships, or its own `theme-<id>` namespace.
+- Right to left, light and dark, several displays: see the guide's checklist.
+- Credit any work it was inspired by in its `PROVENANCE.md`.
+
+## Changing an official theme
+
+1. Change it here, in its folder (`flow/` is LordOS's id `default`; the others keep their names). The source is built
+   inside a LordOS tree, so the usual way is to work there and copy back:
+   `node tools/themes-sync.mjs --export <this clone>` in LordOS copies `themes/<id>/` into the folders here.
+2. When it looks different, take new screenshots in LordOS:
+   `server/tests/app_scene_headless.sh theme_tour_scene <out> <id> en dark` and copy `…-1.png`, `-2.png`, `-3.png` to
+   `<folder>/screenshots/desktop.png`, `windows.png`, `sidebar.png`.
+3. `node tools/catalog.mjs` (rewrites `catalog.json` and the README index), then `node tools/catalog.mjs --check`.
+4. Commit signed off (`git commit -s`, DCO), English only.
+5. In LordOS: `node tools/themes-sync.mjs --from <this clone> --ref <commit or tag>` moves the pin and copies the
+   checked files; `npm run build`, its tests, and a commit of `themes/` there.
+
+Never change an id: LordOS's settings store it.

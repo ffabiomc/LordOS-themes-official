@@ -1,0 +1,15 @@
+{
+  "repository": "lordbasex/LordOS-themes",
+  "themes": [
+    { "id": "default", "folder": "flow", "version": "0.8.9.6.2", "minLordOS": "0.8.9.6.2", "verified": true, "official": true,
+      "captions": { "desktop": "The desktop: menu bar, Dock and wallpaper", "windows": "Text Editor in front, Calculator behind", "sidebar": "Characters: a sidebar, a search field and a selection" } },
+    { "id": "classic", "folder": "classic", "version": "0.8.9.6.2", "minLordOS": "0.8.9.6.2", "verified": true, "official": true,
+      "captions": { "desktop": "The desktop: a centered taskbar", "windows": "Text Editor in front, Calculator behind", "sidebar": "Characters: a sidebar, a search field and a selection" } },
+    { "id": "workspaces", "folder": "workspaces", "version": "0.8.9.6.2", "minLordOS": "0.8.9.6.2", "verified": true, "official": true,
+      "captions": { "desktop": "The desktop: the activity band and the Context Spine", "windows": "Text Editor in front, Calculator behind", "sidebar": "Characters: a sidebar, a search field and a selection" } },
+    { "id": "celeste", "folder": "celeste", "version": "0.8.9.6.2", "minLordOS": "0.8.9.6.2", "verified": true, "official": true,
+      "captions": { "desktop": "The desktop: a frame around the display and its side bar", "windows": "Text Editor in front, Calculator behind", "sidebar": "Characters: a sidebar, a search field and a selection" } },
+    { "id": "luna", "folder": "luna", "version": "0.8.9.6.2", "minLordOS": "0.8.9.6.2", "verified": true, "official": true,
+      "captions": { "desktop": "The desktop: a blue taskbar with a green start button", "windows": "Text Editor in front, Calculator behind", "sidebar": "Characters: a sidebar, a search field and a selection" } }
+  ]
+}
