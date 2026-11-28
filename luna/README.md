@@ -9,16 +9,14 @@ A tribute to the desktops of 2001: glossy blue title bars with rounded tops, a g
 | License | MIT ([LICENSE](LICENSE)) |
 | Version | 0.8.9.6.2, for LordOS 0.8.9.6.2 or later |
 | Status | Official, verified ★: reviewed and signed with LordOS |
+| Wallpaper | Paper hills (`abstract-07-paper-hills`, from the wallpaper catalog: it shows once Settings → Wallpaper has downloaded it), while the person hasn't chosen one (`theme.json` `"wallpaper": { "id" }`, LordOS 0.8.9.6.3) |
 | Since | LordOS 0.8.9.6.2 (in development) |
 
-![The desktop: a blue taskbar with a green start button](screenshots/desktop.png)
-*The desktop: a blue taskbar with a green start button*
+| Dark | Light |
+|---|---|
+| ![Dark mode: its own wallpaper, Settings → Appearance and the Calculator](screenshots/dark.png) | ![Light mode: its own wallpaper, Settings → Appearance and the Calculator](screenshots/light.png) |
 
-![Text Editor in front, Calculator behind](screenshots/windows.png)
-*Text Editor in front, Calculator behind*
-
-![Characters: a sidebar, a search field and a selection](screenshots/sidebar.png)
-*Characters: a sidebar, a search field and a selection*
+*Its own wallpaper, Settings → Appearance in front and the Calculator behind, in dark and light mode (headless, demo identity).*
 
 ## Using it
 

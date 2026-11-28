@@ -26,9 +26,10 @@ Rules for every theme:
 1. Change it here, in its folder (`flow/` is LordOS's id `default`; the others keep their names). The source is built
    inside a LordOS tree, so the usual way is to work there and copy back:
    `node tools/themes-sync.mjs --export <this clone>` in LordOS copies `themes/<id>/` into the folders here.
-2. When it looks different, take new screenshots in LordOS:
-   `server/tests/app_scene_headless.sh theme_tour_scene <out> <id> en dark` and copy `…-1.png`, `-2.png`, `-3.png` to
-   `<folder>/screenshots/desktop.png`, `windows.png`, `sidebar.png`.
+2. When it looks different, take new screenshots in LordOS (dark and light, its own wallpaper, Settings and the
+   Calculator open, a demo identity): `server/tests/app_scene_headless.sh theme_shots_scene <out> <id> en dark` and
+   `… light` with `SCENE_SIZE=1920x1080` (and `THEME_SHOTS_STILLS=<LordOS-wallpapers checkout>/stills` for a theme whose
+   wallpaper is a catalog picture), scaled to 1280 × 720 as `<folder>/screenshots/dark.png` and `light.png`.
 3. `node tools/catalog.mjs` (rewrites `catalog.json` and the README index), then `node tools/catalog.mjs --check`.
 4. Commit signed off (`git commit -s`, DCO), English only.
 5. In LordOS: `node tools/themes-sync.mjs --from <this clone> --ref <commit or tag>` moves the pin and copies the

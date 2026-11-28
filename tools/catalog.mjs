@@ -1,6 +1,6 @@
 // catalog.mjs — writes catalog.json and the README index from the theme folders, so neither is edited by hand.
 //
-//   node tools/catalog.mjs            rewrite catalog.json and README.md
+//   node tools/catalog.mjs            rewrite catalog.json and README.md (README.head.md, the table, README.foot.md)
 //   node tools/catalog.mjs --check    exit 1 if either would change (CI, and before every commit)
 //
 // The fixed facts of each theme (its LordOS id, folder, version, minLordOS, verified star) are in themes.json; the rest
@@ -65,10 +65,18 @@ const themes = index.themes.map((x) => {
 });
 const catalog = `${JSON.stringify({ format: 1, repository: index.repository, themes }, null, 1)}\n`;
 
-// README.md: the intro (README.head.md) and one table row per theme, with its first screenshot
+// README.md: the intro (README.head.md), one table row per theme with its dark and light screenshots side by side,
+// and the credits (README.foot.md). No author or licence columns: every theme here is LordOS's own (each folder's
+// README and theme.json name them).
 const head = fs.readFileSync(path.join(root, 'tools', 'README.head.md'), 'utf8');
-const rows = themes.map((t) => `| [![${t.name}](${t.folder}/${t.screenshots[0].path})](${t.folder}/) | **[${t.name}](${t.folder}/)**${t.verified ? ' ★' : ''}<br>${t.description} | ${t.author}, ${t.organization} | ${t.license} | \`${t.id}\` | ${t.version} (LordOS ${t.minLordOS} or later) |`);
-const readme = `${head.trimEnd()}\n\n| | Theme | Author | License | LordOS id | Version |\n|---|---|---|---|---|---|\n${rows.join('\n')}\n\n★ verified: an official theme, reviewed and signed with LordOS. Every file's size and SHA-256 is in [\`catalog.json\`](catalog.json).\n`;
+const foot = fs.readFileSync(path.join(root, 'tools', 'README.foot.md'), 'utf8');
+const shotsOf = (t) => {
+  const pick = ['dark.png', 'light.png'].map((n) => t.screenshots.find((x) => x.path === `screenshots/${n}`)).filter(Boolean);
+  const list = pick.length ? pick : t.screenshots.slice(0, 1);
+  return list.map((x) => `<a href="${t.folder}/"><img src="${t.folder}/${x.path}" width="220" alt="${t.name}, ${x.path.replace(/^screenshots\/|\.png$/g, '')} mode"></a>`).join(' ');
+};
+const rows = themes.map((t) => `| ${shotsOf(t)} | **[${t.name}](${t.folder}/)**${t.verified ? ' ★' : ''}<br>${t.description} | \`${t.id}\` | ${t.version} (LordOS ${t.minLordOS} or later) |`);
+const readme = `${head.trimEnd()}\n\n| Dark and light | Theme | LordOS id | Version |\n|---|---|---|---|\n${rows.join('\n')}\n\n★ verified: an official theme, reviewed and signed with LordOS. Every file's size and SHA-256 is in [\`catalog.json\`](catalog.json).\n\n${foot.trim()}\n`;
 
 let changed = false;
 for (const [file, text] of [['catalog.json', catalog], ['README.md', readme]]) {

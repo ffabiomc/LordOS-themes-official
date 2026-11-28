@@ -2,12 +2,12 @@
   "repository": "lordbasex/LordOS-themes-official",
   "themes": [
     { "id": "default", "folder": "flow", "version": "0.8.9.6.2", "minLordOS": "0.8.9.6.2", "verified": true, "official": true,
-      "captions": { "desktop": "The desktop: menu bar, Dock and wallpaper", "windows": "Text Editor in front, Calculator behind", "sidebar": "Characters: a sidebar, a search field and a selection" } },
+      "captions": { "dark": "Dark mode: its own wallpaper, Settings → Appearance and the Calculator", "light": "Light mode: its own wallpaper, Settings → Appearance and the Calculator" } },
     { "id": "classic", "folder": "classic", "version": "0.8.9.6.2", "minLordOS": "0.8.9.6.2", "verified": true, "official": true,
-      "captions": { "desktop": "The desktop: a centered taskbar", "windows": "Text Editor in front, Calculator behind", "sidebar": "Characters: a sidebar, a search field and a selection" } },
+      "captions": { "dark": "Dark mode: its own wallpaper, Settings → Appearance and the Calculator", "light": "Light mode: its own wallpaper, Settings → Appearance and the Calculator" } },
     { "id": "workspaces", "folder": "workspaces", "version": "0.8.9.6.2", "minLordOS": "0.8.9.6.2", "verified": true, "official": true,
-      "captions": { "desktop": "The desktop: the activity band and the Context Spine", "windows": "Text Editor in front, Calculator behind", "sidebar": "Characters: a sidebar, a search field and a selection" } },
+      "captions": { "dark": "Dark mode: its own wallpaper, Settings → Appearance and the Calculator", "light": "Light mode: its own wallpaper, Settings → Appearance and the Calculator" } },
     { "id": "luna", "folder": "luna", "version": "0.8.9.6.2", "minLordOS": "0.8.9.6.2", "verified": true, "official": true,
-      "captions": { "desktop": "The desktop: a blue taskbar with a green start button", "windows": "Text Editor in front, Calculator behind", "sidebar": "Characters: a sidebar, a search field and a selection" } }
+      "captions": { "dark": "Dark mode: its own wallpaper, Settings → Appearance and the Calculator", "light": "Light mode: its own wallpaper, Settings → Appearance and the Calculator" } }
   ]
 }
