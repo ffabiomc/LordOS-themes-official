@@ -29,6 +29,6 @@ Classic ships with LordOS: choose it in **Settings → Appearance → Desktop st
 This folder is the theme's source, exactly as LordOS builds it. LordOS copies it into `themes/classic/` of its tree
 (`tools/themes-sync.mjs`, which checks every file against [`catalog.json`](../catalog.json)) and `npm run build`
 bundles it with React, the SDK and the apps; the bundle is then signed with the rest of LordOS's code. It imports
-`@lordos/sdk` and `@lordos/runtime` from that tree. Its `components/Menu.jsx`, `QuickSettings.jsx`, `NotificationCenter.jsx`, `StartMenu.jsx` and `glyphs.jsx` are also used by Workspaces, Celeste and Luna.
+`@lordos/sdk` and `@lordos/runtime` from that tree. Its `components/Menu.jsx`, `QuickSettings.jsx`, `NotificationCenter.jsx`, `StartMenu.jsx` and `glyphs.jsx` are also used by Workspaces and Luna.
 
 See [PROVENANCE.md](PROVENANCE.md) for where it comes from.

@@ -9,7 +9,8 @@ the issue form. The full guide is LordOS's [`docs/THEMES-GUIDE.md`](https://gith
 Share it with the **"New desktop style"** issue form in the LordOS repository
 ([open the form](https://github.com/lordbasex/LordOS/issues/new?template=new-desktop-style.yml)). A community theme
 installs from its source `.zip` in Settings → Appearance → Install from a File…, where LordOS builds it itself and runs
-it with a restricted API. Only the official themes live in this repository.
+it with a restricted API. Only the official themes live in this repository; community themes are collected in
+[LordOS-themes-community](https://github.com/lordbasex/LordOS-themes-community).
 
 Rules for every theme:
 

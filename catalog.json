@@ -1,6 +1,6 @@
 {
  "format": 1,
- "repository": "lordbasex/LordOS-themes",
+ "repository": "lordbasex/LordOS-themes-official",
  "themes": [
   {
    "id": "default",
@@ -239,13 +239,13 @@
     },
     {
      "path": "PROVENANCE.md",
-     "size": 1127,
-     "sha256": "041d194d7e0dc0a6fc613451b86c3f26601310efb1562bcde9f93a0f3e12078a"
+     "size": 1118,
+     "sha256": "c7e61ed33989f43f56a27cbe07bc1fd627512b000d1c42066e21941fc739ee15"
     },
     {
      "path": "README.md",
-     "size": 1644,
-     "sha256": "2a9c6ebe261721e046f9615790bb3ab84095da50fd4d3f20d1d9be72b070ca18"
+     "size": 1635,
+     "sha256": "a67ab252dc5ce29b6c8dd36c1d35de7b1eba608804919300290921fa50483222"
     }
    ],
    "screenshots": [
@@ -468,140 +468,6 @@
      "path": "screenshots/windows.png",
      "size": 999003,
      "sha256": "4ed325bb036d030bc7827c0b54128a7082ebd9d944124b36ec8cbd4d013b1a31",
-     "w": 1280,
-     "h": 800,
-     "caption": "Text Editor in front, Calculator behind"
-    }
-   ]
-  },
-  {
-   "id": "celeste",
-   "folder": "celeste",
-   "name": "Celeste",
-   "description": "A screen frame with a side bar and drawers that slide out of its edges. Inspired by Caelestia (caelestia-dots/shell).",
-   "author": "Federico Pereira",
-   "email": "fpereira@iperfex.com",
-   "organization": "IPERFEX",
-   "license": "MIT",
-   "version": "0.8.9.6.2",
-   "minLordOS": "0.8.9.6.2",
-   "verified": true,
-   "official": true,
-   "files": [
-    {
-     "path": "cae.js",
-     "size": 4697,
-     "sha256": "57eb997fc8af3e0fedb21ad36b8e93c611d9885207236689123ce3bca4ebb1c5"
-    },
-    {
-     "path": "components/Backdrop.jsx",
-     "size": 3472,
-     "sha256": "011c43b3ec6befaac0a611f2fc0fd3c9520c4b2408f331f440553b3d69f916f1"
-    },
-    {
-     "path": "components/Bar.jsx",
-     "size": 9160,
-     "sha256": "a3faf392c9aebd77d7a3e1c5fe878daa0e9b71974cc3ada4e90c002c0988d050"
-    },
-    {
-     "path": "components/Drawer.jsx",
-     "size": 3578,
-     "sha256": "f215441372138b49c447512ab5bd7574afc8f1523da8a6a62dfb0e2ab9ed84cb"
-    },
-    {
-     "path": "components/Frame.jsx",
-     "size": 2333,
-     "sha256": "ab0c5191637108f03e7e34b3478f22b39b592b1b77e766f1710f4eedb92af668"
-    },
-    {
-     "path": "components/Glyph.jsx",
-     "size": 6934,
-     "sha256": "483ab211df72d263a4eea2b3f8294b306c3eb78b4fbde28d8edfbcff5c92d38e"
-    },
-    {
-     "path": "components/Guard.jsx",
-     "size": 623,
-     "sha256": "e75086d05d876e30dba22574a3ca92e7213d35feb9dff07a4fa4cfd0fdd832f7"
-    },
-    {
-     "path": "components/Panels.jsx",
-     "size": 26056,
-     "sha256": "b7bdac41e2d3ef69410e9857e0a2621dc26a45190a18f5c3d63c7408023326bc"
-    },
-    {
-     "path": "components/Window.jsx",
-     "size": 11209,
-     "sha256": "457dbd72d42ec17dacded82c1a95a395ec8a5880decd02e0409620fa20e9e74b"
-    },
-    {
-     "path": "index.jsx",
-     "size": 16929,
-     "sha256": "601739e251e9d936fae15a904ea484c8947909610d67a8f0562b2b68d2b8574c"
-    },
-    {
-     "path": "mediaHook.js",
-     "size": 2015,
-     "sha256": "31f933741e5126ded2a341809af838e1ae53c15785a7f9cd1dd7f815d69f8822"
-    },
-    {
-     "path": "minimize.js",
-     "size": 465,
-     "sha256": "370a27f57b341128015c123183dc0fc08e3a67f1dd200bbc2d10a50e77031253"
-    },
-    {
-     "path": "model.js",
-     "size": 5643,
-     "sha256": "656618e02d57999699897fe4851ca71cbceaf8d6d78f52cc4c1f41ecce38d3b9"
-    },
-    {
-     "path": "theme.json",
-     "size": 1488,
-     "sha256": "b9c02c5377ebd0e5a38eac6560b6761e7d0af3ab29ea639a3b7079511921d044"
-    },
-    {
-     "path": "tokens.js",
-     "size": 2350,
-     "sha256": "8bd6e350a444a6dd4595341f1e5552f7a7f690bcfb00ffcd2bf080b825c656c0"
-    }
-   ],
-   "docs": [
-    {
-     "path": "LICENSE",
-     "size": 1082,
-     "sha256": "cacaa7d9ddccc070415bf3ddb81c2f5931876b35e7aa2e8a02a6db848cb420c4"
-    },
-    {
-     "path": "PROVENANCE.md",
-     "size": 1182,
-     "sha256": "f890324dd105956becb710b5e804f9fe712368eb0cd11c3afb17dfaa93f9c11e"
-    },
-    {
-     "path": "README.md",
-     "size": 1651,
-     "sha256": "a4d726b573ad3030ac15fddcde30ac3b0438001bd2e9c7f3811288cd55685ea3"
-    }
-   ],
-   "screenshots": [
-    {
-     "path": "screenshots/desktop.png",
-     "size": 2429824,
-     "sha256": "1b080aeda649fef95bcb1ad513bb59a38f1f405d1bac6941fcd8ad1f4d037f4f",
-     "w": 1280,
-     "h": 800,
-     "caption": "The desktop: a frame around the display and its side bar"
-    },
-    {
-     "path": "screenshots/sidebar.png",
-     "size": 1151037,
-     "sha256": "77eb9c7413204c9c8d5b6eea5e91614105ca242a5c60e4421fff9d5e2e0f105e",
-     "w": 1280,
-     "h": 800,
-     "caption": "Characters: a sidebar, a search field and a selection"
-    },
-    {
-     "path": "screenshots/windows.png",
-     "size": 1140436,
-     "sha256": "836c8213be7241780bfd56cf8bdc4c4d7160b040363fbccc0686751dca0728cd",
      "w": 1280,
      "h": 800,
      "caption": "Text Editor in front, Calculator behind"

@@ -1,8 +1,12 @@
-# LordOS themes
+# LordOS themes (official)
 
 The official desktop styles of [LordOS](https://lordos.org): each one draws the whole desktop (bars, Dock or taskbar,
 menus, window frames) as a React app that LordOS's own engine paints. They ship with LordOS and are chosen in
-**Settings → Appearance → Desktop style**.
+**Settings → Appearance → Desktop style**: Flow, Classic, Workspaces and Luna.
+
+Themes made by the community live in [LordOS-themes-community](https://github.com/lordbasex/LordOS-themes-community)
+and install from a file (Settings → Appearance → Install from a File…). Celeste, by u/ExcuseOutside4981, moved there
+in LordOS 0.8.9.6.3. This repository was called LordOS-themes until 2026-11-28; GitHub sends the old address here.
 
 This repository is where they are developed, the way [LordOS-wallpapers](https://github.com/lordbasex/LordOS-wallpapers)
 holds the wallpapers. LordOS pins one commit of it (`themes/upstream.json` in its tree), keeps a checked copy of that
