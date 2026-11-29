@@ -6,7 +6,9 @@
 // The fixed facts of each theme (its LordOS id, folder, version, minLordOS, verified star) are in themes.json; the rest
 // comes from each folder: name, description, author, email, organization and license from its theme.json, and the size
 // and SHA-256 of every file. A folder holds three kinds of file:
-//   docs          README.md, LICENSE, PROVENANCE.md (stay in this repository)
+//   docs          README.md, LICENSE, PROVENANCE.md, listing.json (stay in this repository; listing.json holds the
+//                 catalog texts lordos.org and Settings → Appearance show, in all 35 languages: LordOS's
+//                 tools/themes-catalog.mjs reads it)
 //   screenshots   screenshots/*.png (stay in this repository; listed in the README)
 //   files         everything else: the theme's source, which LordOS's tools/themes-sync.mjs copies into themes/<id>/
 // LordOS checks every file against this catalog before it copies it, and its build signs the bundle it makes.
@@ -18,7 +20,7 @@ import path from 'node:path';
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const check = process.argv.includes('--check');
 const index = JSON.parse(fs.readFileSync(path.join(root, 'themes.json'), 'utf8'));
-const DOCS = ['README.md', 'LICENSE', 'PROVENANCE.md'];
+const DOCS = ['README.md', 'LICENSE', 'PROVENANCE.md', 'listing.json'];
 
 const sha = (b) => createHash('sha256').update(b).digest('hex');
 function walk(dir, rel = '') {

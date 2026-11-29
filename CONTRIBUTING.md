@@ -31,9 +31,12 @@ Rules for every theme:
    `… light` with `SCENE_SIZE=1920x1080`, scaled to 1280 × 720 as `<folder>/screenshots/dark.png` and `light.png` (a
    theme whose wallpaper is a catalog picture bundles its 1080p copy under the catalog's id, as Luna does, so it shows
    headless too).
-3. `node tools/catalog.mjs` (rewrites `catalog.json` and the README index), then `node tools/catalog.mjs --check`.
-4. Commit signed off (`git commit -s`, DCO), English only.
-5. In LordOS: `node tools/themes-sync.mjs --from <this clone> --ref <commit or tag>` moves the pin and copies the
+3. If what it does changed, update its `listing.json`: the categories, description and points that lordos.org and
+   Settings → Appearance show (LordOS's `tools/themes-catalog.mjs` reads it). Every text in all 35 LordOS languages,
+   as `tools/themes-catalog.mjs build --release` requires; the same number of points in each.
+4. `node tools/catalog.mjs` (rewrites `catalog.json` and the README index), then `node tools/catalog.mjs --check`.
+5. Commit signed off (`git commit -s`, DCO), English only.
+6. In LordOS: `node tools/themes-sync.mjs --from <this clone> --ref <commit or tag>` moves the pin and copies the
    checked files; `npm run build`, its tests, and a commit of `themes/` there.
 
 Never change an id: LordOS's settings store it.
