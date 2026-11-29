@@ -113,7 +113,7 @@ export function Menu({ t, items: raw, x, y, above, onClose, width: minWidth = 24
     if (nested && it.submenu) { clearTimeout(timer.current); setOpen(subAt(i, false)); return; }
     onClose(); it.onClick?.();
   };
-  const arrow = rtl ? '‹' : '›';
+  const arrow = '›';                   // mirrored by the engine in right-to-left (a bidi-mirrored character)
   const rows = items.map((it, i) => (it === '-'
     ? <View key={i} style={{ height: 1, backgroundColor: t.separator, marginVertical: 4, marginHorizontal: 6 }} />
     : (
