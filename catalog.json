@@ -103,8 +103,8 @@
     },
     {
      "path": "theme.json",
-     "size": 421,
-     "sha256": "9a6d1f22683c870826abbe790ccf10662b039b659135932064216b962eb73376"
+     "size": 455,
+     "sha256": "cb48ff63892676aac3b492184583a6c78ee5b745c2808c8ee365ce8a0d0238ce"
     },
     {
      "path": "tokens.js",
@@ -283,8 +283,8 @@
     },
     {
      "path": "theme.json",
-     "size": 456,
-     "sha256": "54079eeec97e5ea7096179a3fdb0683ec74d9b24fcd5b21937b8ac04669eb795"
+     "size": 491,
+     "sha256": "e656d4670af51877a4ceb366214bc755a5f1c01485f13b9e989a11d4f43812af"
     },
     {
      "path": "tokens.js",
@@ -538,8 +538,8 @@
     },
     {
      "path": "theme.json",
-     "size": 1343,
-     "sha256": "1b27152a6b58f3113ccba9f17f2fd2db4b8c78a09704fcd1009de13d9a84d17f"
+     "size": 1378,
+     "sha256": "f43938fb4691ab919a23e92e406886d39b44214702c0e6d64cdabfdaaff64911"
     },
     {
      "path": "tiler.js",
@@ -743,8 +743,8 @@
     },
     {
      "path": "theme.json",
-     "size": 523,
-     "sha256": "7c529ed571c01bc721562268bd8eed4ebbe1198d916f4808307573535d5c3160"
+     "size": 558,
+     "sha256": "a00d73b7ca151b733776ae680a42aa103b78c53f8c0e3e9d559ef85fe173d07d"
     },
     {
      "path": "tokens.js",
