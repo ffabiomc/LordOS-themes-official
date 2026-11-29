@@ -18,9 +18,9 @@ u/ExcuseOutside4981, moved there in LordOS 0.8.9.6.3).
   have the whole SDK and are updated with LordOS.
 - **Community themes: installed by the person.** Today a community theme installs from its source `.zip` in
   Settings → Appearance → Install from a File…: LordOS checks and builds it itself (in a sandbox) and runs it in an
-  isolated realm with a restricted API, after a one-time confirmation that names its author. A **signed catalog** of
-  community themes, so they can be found and installed from Settings without downloading a file, is coming
-  (its proposed format is in LordOS-themes-community).
+  isolated realm with a restricted API, after a one-time confirmation that names its author. From LordOS 0.8.9.6.3 (in
+  development), Settings → Appearance also lists them from LordOS's **signed catalog**
+  ([lordos.org/themes](https://lordos.org/themes/)), so they install with one click.
 
 Themes have names of their own, never "Lord …". `catalog.json` and the table below are written by
 `node tools/catalog.mjs` from each folder's `theme.json` and `themes.json`; never edit them by hand. Each folder holds the
