@@ -9,7 +9,7 @@ A tribute to the desktops of 2001: glossy blue title bars with rounded tops, a g
 | License | MIT ([LICENSE](LICENSE)) |
 | Version | 0.8.9.6.2, for LordOS 0.8.9.6.2 or later |
 | Status | Official, verified ★: reviewed and signed with LordOS |
-| Wallpaper | Paper hills (`abstract-07-paper-hills`, from the wallpaper catalog: it shows once Settings → Wallpaper has downloaded it), while the person hasn't chosen one (`theme.json` `"wallpaper": { "id" }`, LordOS 0.8.9.6.3) |
+| Wallpaper | Paper hills (`abstract-07-paper-hills`, from the wallpaper catalog; its 1080p copy is bundled in `assets/` until Settings → Wallpaper downloads the catalog's), while the person hasn't chosen one (`theme.json` `"wallpaper": { "id" }`, LordOS 0.8.9.6.3) |
 | Since | LordOS 0.8.9.6.2 (in development) |
 
 | Dark | Light |

@@ -120,8 +120,8 @@
     },
     {
      "path": "PROVENANCE.md",
-     "size": 1082,
-     "sha256": "7179025825032d6a17d335780cd8ad4357ac64b86e5cb7d0534c679bb49bd5af"
+     "size": 1112,
+     "sha256": "a22ba70c2adb8b87d0faa560f984109a675bd32cbc9e7e9ddb9b4abdb0b64aae"
     },
     {
      "path": "README.md",
@@ -231,8 +231,8 @@
     },
     {
      "path": "PROVENANCE.md",
-     "size": 1118,
-     "sha256": "c7e61ed33989f43f56a27cbe07bc1fd627512b000d1c42066e21941fc739ee15"
+     "size": 1148,
+     "sha256": "989a5c19dac8c1ea6f061a4aa16f3eb03dc56881f0070bad17433ae506102014"
     },
     {
      "path": "README.md",
@@ -422,8 +422,8 @@
     },
     {
      "path": "PROVENANCE.md",
-     "size": 1165,
-     "sha256": "8311848feab526623c7af5fa00a2c78082de9bdd564b6fd8378a21a8a5889220"
+     "size": 1195,
+     "sha256": "542270177b58cdf3725dfd01a4a8b941670e0b9e273548638cd757565273f9a6"
     },
     {
      "path": "README.md",
@@ -464,6 +464,16 @@
    "verified": true,
    "official": true,
    "files": [
+    {
+     "path": "assets/paper-hills.jpg",
+     "size": 99712,
+     "sha256": "c478ce0ff3ef811cda9cc0b9c611a97a72895989629ae9feff1fc5a37d300a7e"
+    },
+    {
+     "path": "assets/thumbs/paper-hills.jpg",
+     "size": 6681,
+     "sha256": "8af8fb659846c60e74f83653930bc7bc1befbc74fdae42f07e4742312c5068d6"
+    },
     {
      "path": "components/StartMenu.jsx",
      "size": 9548,
@@ -531,8 +541,8 @@
     },
     {
      "path": "tokens.js",
-     "size": 5711,
-     "sha256": "94364c23aed8f81ac884c055773adbaed9293b0954e77b06353c0c9d49bc8cf3"
+     "size": 6179,
+     "sha256": "ca13e2d9d2aaadc661a5b85b94db4b0147c501ea4f3e79dda176a1921ca5c0d6"
     }
    ],
    "docs": [
@@ -543,13 +553,13 @@
     },
     {
      "path": "PROVENANCE.md",
-     "size": 1177,
-     "sha256": "4983105eb63208a6e7e85dd8fb40ad76923e2456ba6ecf9a38b91e9e41054c26"
+     "size": 1466,
+     "sha256": "408b4ee64fa6c1523b35412abb671a4b4f6f3bdeb927a9054e74354121277110"
     },
     {
      "path": "README.md",
-     "size": 1877,
-     "sha256": "ead4f1b337425b00511b629a6c013a7f3aedf7fb6160b6d61adbea8de84ebdcd"
+     "size": 1914,
+     "sha256": "dd645857ef795bdad997feb85fea9a907decfa5bb8b21e5354026e8a83d3f3c9"
     }
    ],
    "screenshots": [
