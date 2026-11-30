@@ -8,6 +8,9 @@
   "sketch": { "rail": true, "pills": true, "frame": true },
   "desktopArrows": true,
   "displayApps": true,
+  "supports": ["accent", "transparency", "windowButtonSize", "windowButtonSide", "windowMenuTiling", "snap", "browserTabs", "windowMenu"],
+  "windowMenu": { "opener": ["icon", "button", "titlebarRightClick", "altSpace"], "linuxMenuRow": false },
+  "windowButtonsDefault": "right",
   "wallpaper": { "id": "cyberpunk-panorama", "slideshow": true },
   "options": [
     { "key": "surface", "label": "shell.ws.surface.title", "hint": "shell.ws.opt.surfaceHint", "default": "crystal",

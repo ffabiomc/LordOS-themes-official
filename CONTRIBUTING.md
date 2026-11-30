@@ -30,7 +30,12 @@ Rules for every theme:
    Calculator open, a demo identity): `server/tests/app_scene_headless.sh theme_shots_scene <out> <id> en dark` and
    `… light` with `SCENE_SIZE=1920x1080`, scaled to 1280 × 720 as `<folder>/screenshots/dark.png` and `light.png` (a
    theme whose wallpaper is a catalog picture bundles its 1080p copy under the catalog's id, as Luna does, so it shows
-   headless too).
+   headless too). The gallery lordos.org/themes/ shows is `<folder>/screenshots/dark-1.png` … `dark-4.png` and
+   `light-1.png` … `light-4.png` (up to 8 per mode, numbered from 1 with no gap), full 1920 × 1080:
+   `server/tests/theme_gallery_headless.sh <id> <out> en dark` and `… light` take the desktop, its launcher, its quick
+   settings and two sets of apps with a demo identity, opened with a real pointer and keyboard through the test hooks
+   (per-theme steps in `server/tests/theme_gallery_scene/plans.json`); look at every picture before committing it and
+   keep each under 4 MB (a 256-colour PNG is plenty).
 3. If what it does changed, update its `listing.json`: the categories, description and points that lordos.org and
    Settings → Appearance show (LordOS's `tools/themes-catalog.mjs` reads it). Every text in all 35 LordOS languages,
    as `tools/themes-catalog.mjs build --release` requires; the same number of points in each.
